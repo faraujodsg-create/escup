@@ -123,6 +123,16 @@ const PRODUTOS = [
     opcoes: ["Rosa", "Preto", "Outra cor, a combinar"],
     foto: "img/produtos/porta-lata-tampa.jpg",
   },
+  {
+    id: "mascote-urubu",
+    nome: "Mascote Urubu",
+    detalhe: "Cores e detalhes combinados no WhatsApp",
+    categoria: "Colecionáveis",
+    preco: 170,
+    estoque: null,
+    encomenda: true,
+    foto: "img/produtos/mascote-urubu.jpg",
+  },
 ];
 
 /* ---------------------------------------------------------
