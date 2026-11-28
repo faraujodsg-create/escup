@@ -126,11 +126,10 @@ const PRODUTOS = [
   {
     id: "mascote-urubu",
     nome: "Mascote Urubu",
-    detalhe: "Cores e detalhes combinados no WhatsApp",
+    detalhe: "Pronta entrega",
     categoria: "Colecionáveis",
     preco: 170,
-    estoque: null,
-    encomenda: true,
+    estoque: 1,
     foto: "img/produtos/mascote-urubu.jpg",
   },
 ];
