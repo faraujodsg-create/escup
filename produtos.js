@@ -102,6 +102,27 @@ const PRODUTOS = [
     estoque: 1,
     foto: "img/produtos/espartano.jpg",
   },
+  {
+    id: "caneca-termica-time",
+    nome: "Caneca térmica personalizada do seu time",
+    detalhe: "Você escolhe o time e as cores",
+    categoria: "Personalizados",
+    preco: 160,
+    estoque: null,
+    encomenda: true,
+    foto: "img/produtos/caneca-termica-time.jpg",
+  },
+  {
+    id: "porta-lata-tampa",
+    nome: "Porta-lata com tampa",
+    detalhe: "Acompanha a tampa. Várias cores sob consulta",
+    categoria: "Utilidades",
+    preco: 60,
+    estoque: null,
+    encomenda: true,
+    opcoes: ["Rosa", "Preto", "Outra cor, a combinar"],
+    foto: "img/produtos/porta-lata-tampa.jpg",
+  },
 ];
 
 /* ---------------------------------------------------------

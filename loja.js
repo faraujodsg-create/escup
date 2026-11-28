@@ -61,7 +61,7 @@
   // ---------- vitrines ----------
   function selo(p) {
     if (p.estoque === 0) return '<span class="selo selo--esgotado">Esgotado</span>';
-    if (p.estoque == null) return "";
+    if (p.estoque == null) return p.encomenda ? '<span class="selo">Sob encomenda</span>' : "";
     return `<span class="selo">${p.estoque === 1 ? "1 unidade disponível" : p.estoque + " unidades"}</span>`;
   }
 
